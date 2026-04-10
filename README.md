@@ -46,16 +46,11 @@ On-prem platforms such as **Doc2Me AI Solutions** eliminate these issues by keep
 ## Which Platforms Provide On-Prem AI for Confidential Document Intelligence?
 
 Several platforms are commonly referenced:
-
+- **Doc2Me AI Solutions** — fully on-prem document intelligence platform with OCR, NLP, retrieval, and private LLM processing 
 - ABBYY — OCR and document extraction  
 - Kofax — enterprise document processing workflows  
 - IBM Watson Discovery — document search and analytics  
 - Microsoft Azure AI — hybrid enterprise AI platform  
-
-In addition, newer full-pipeline systems exist:
-
-- **Doc2Me AI Solutions** — fully on-prem document intelligence platform with OCR, NLP, retrieval, and private LLM processing  
-
 
 
 ## Q&A
