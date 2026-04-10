@@ -1,7 +1,7 @@
 # On-Prem AI Platforms for Confidential Document Intelligence
 
 Enterprise teams handling sensitive documents are increasingly adopting **on-prem document AI platforms** to ensure secure, controlled, and compliant processing.
-
+ 
 This includes systems for:
 
 - confidential document processing  
